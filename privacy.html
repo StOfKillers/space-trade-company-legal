@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Space Trade Company</title>
-<meta name="description" content="Privacy Policy for the Space Trade Company mobile game.">
+<title>Privacy Policy &amp; Terms and Conditions — Space Trade Company</title>
+<meta name="description" content="Privacy Policy and Terms and Conditions for the Space Trade Company mobile game.">
 <style>
   :root {
     --bg: #ffffff;
@@ -25,6 +25,7 @@
     }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
     margin: 0;
     padding: 2rem 1.25rem 5rem;
@@ -34,24 +35,75 @@
     -webkit-text-size-adjust: 100%;
   }
   main { max-width: 46rem; margin: 0 auto; }
+
   h1 {
     font-size: clamp(1.7rem, 5vw, 2.3rem);
     line-height: 1.2;
     margin: 0 0 .35rem;
     letter-spacing: -0.01em;
   }
-  h2 {
-    font-size: 1.18rem;
-    margin: 2.4rem 0 .6rem;
-    padding-top: 1.4rem;
+  .effective { color: var(--muted); font-size: .92rem; margin: 0 0 2rem; }
+
+  /* Document titles (Privacy Policy / Terms and Conditions) */
+  h2.doc {
+    font-size: clamp(1.4rem, 4vw, 1.8rem);
+    margin: 3.5rem 0 .3rem;
+    padding-top: 2rem;
+    border-top: 3px solid var(--accent);
+    scroll-margin-top: 1rem;
+  }
+  /* Section headings within a document */
+  h3 {
+    font-size: 1.15rem;
+    margin: 2.2rem 0 .6rem;
+    padding-top: 1.3rem;
     border-top: 1px solid var(--border);
     color: var(--accent);
+    scroll-margin-top: 1rem;
   }
-  p, li { color: var(--text); }
   ul { padding-left: 1.25rem; }
   li { margin: .35rem 0; }
   a { color: var(--accent); overflow-wrap: break-word; }
-  .effective { color: var(--muted); font-size: .92rem; margin: 0 0 2rem; }
+
+  /* Table of contents */
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.4rem 1.4rem;
+    margin: 2rem 0 1rem;
+  }
+  nav.toc h2 {
+    font-size: 1rem;
+    margin: 0 0 1rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--muted);
+    border: 0;
+    padding: 0;
+  }
+  .toc-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.5rem;
+  }
+  .toc-cols h3 {
+    font-size: .95rem;
+    margin: 0 0 .5rem;
+    padding: 0;
+    border: 0;
+    color: var(--text);
+  }
+  .toc-cols ol {
+    margin: 0;
+    padding-left: 1.2rem;
+    font-size: .93rem;
+    line-height: 1.5;
+  }
+  .toc-cols li { margin: .28rem 0; }
+  .toc-cols a { text-decoration: none; }
+  .toc-cols a:hover { text-decoration: underline; }
+
   .glance {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -68,6 +120,15 @@
     margin: 1rem 0;
     line-height: 1.5;
   }
+  .totop {
+    display: inline-block;
+    margin-top: 2.5rem;
+    font-size: .88rem;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .totop:hover { text-decoration: underline; }
+
   footer {
     margin-top: 3.5rem;
     padding-top: 1.2rem;
@@ -79,10 +140,56 @@
 </style>
 </head>
 <body>
-<main>
+<main id="top">
 
-<h1>Privacy Policy</h1>
-<p class="effective">Space Trade Company &middot; Effective 16 August 2026</p>
+<h1>Space Trade Company &mdash; Legal</h1>
+<p class="effective">Privacy Policy and Terms and Conditions &middot; Both effective 16 August 2026</p>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <div class="toc-cols">
+    <div>
+      <h3><a href="#privacy-policy">Privacy Policy</a></h3>
+      <ol>
+        <li><a href="#controller">Who is responsible for your data</a></li>
+        <li><a href="#information">What information is processed</a></li>
+        <li><a href="#legal-basis">Purposes and legal basis</a></li>
+        <li><a href="#where">Where your data is processed</a></li>
+        <li><a href="#retention">How long it is kept</a></li>
+        <li><a href="#third-parties">Third parties</a></li>
+        <li><a href="#advertising">Advertising</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#age">Age requirement</a></li>
+        <li><a href="#no-accounts">No user accounts</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#privacy-changes">Changes to this policy</a></li>
+        <li><a href="#privacy-contact">Contact</a></li>
+      </ol>
+    </div>
+    <div>
+      <h3><a href="#terms">Terms and Conditions</a></h3>
+      <ol>
+        <li><a href="#terms-age">Age requirement</a></li>
+        <li><a href="#licence">Your licence to use the Application</a></li>
+        <li><a href="#fair-play">Fair play in online multiplayer</a></li>
+        <li><a href="#cost">Cost, advertising and future changes</a></li>
+        <li><a href="#availability">Service availability</a></li>
+        <li><a href="#device">Your device and your connection</a></li>
+        <li><a href="#disclaimer">Disclaimer</a></li>
+        <li><a href="#liability">Limitation of liability</a></li>
+        <li><a href="#termination">Termination</a></li>
+        <li><a href="#terms-third-party">Third-party services</a></li>
+        <li><a href="#governing-law">Governing law and disputes</a></li>
+        <li><a href="#terms-changes">Changes to these Terms</a></li>
+        <li><a href="#terms-contact">Contact</a></li>
+      </ol>
+    </div>
+  </div>
+</nav>
+
+
+<h2 class="doc" id="privacy-policy">Privacy Policy</h2>
+<p class="effective">Effective 16 August 2026</p>
 
 <p>This Privacy Policy explains what happens to your information when you use the Space Trade Company app (the &ldquo;Application&rdquo;), a game created by Einar Sandstrom (the &ldquo;Service Provider&rdquo;). The Application is free to use and is provided &ldquo;AS IS&rdquo;.</p>
 
@@ -98,7 +205,7 @@
 </ul>
 </div>
 
-<h2>Who is responsible for your data</h2>
+<h3 id="controller">Who is responsible for your data</h3>
 <p>The data controller for the processing described here is:</p>
 <div class="address">
 Einar Sandstrom<br>
@@ -109,7 +216,7 @@ Email: <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>
 </div>
 <p>The Service Provider is an individual developer based in Sweden. There is no statutory requirement for a Data Protection Officer for processing of this scale, and none has been appointed. Please direct all privacy questions to the email address above.</p>
 
-<h2>What information is processed</h2>
+<h3 id="information">What information is processed</h3>
 <p>In single-player, solo and tutorial modes, the Application processes no personal data at all and does not require an internet connection.</p>
 <p>When you use online multiplayer, your device connects to a relay server operated by the Service Provider. The following is processed during a multiplayer session:</p>
 <ul>
@@ -121,7 +228,7 @@ Email: <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>
 <p>The Application also writes diagnostic log messages to your device's own storage. These stay on your device, are never transmitted to the Service Provider, and are deleted when you clear the Application's data or uninstall it.</p>
 <p>The Application does not use Artificial Intelligence technologies to process your data. The computer opponents in the game are rule-based and do not analyse anything you type.</p>
 
-<h2>Purposes and legal basis</h2>
+<h3 id="legal-basis">Purposes and legal basis</h3>
 <p>Under the General Data Protection Regulation (GDPR), the Service Provider relies on the following legal bases:</p>
 <ul>
 <li><strong>Delivering the multiplayer match you asked to join</strong>, which requires your player name, your game state and a live connection: performance of a contract, GDPR Article 6(1)(b). Without this information a multiplayer match cannot function.</li>
@@ -129,55 +236,128 @@ Email: <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>
 </ul>
 <p>Your data is never used for advertising, profiling, automated decision-making, or any form of tracking, and is never sold or rented to anyone.</p>
 
-<h2>Where your data is processed</h2>
+<h3 id="where">Where your data is processed</h3>
 <p>The relay server runs on Microsoft Azure in the <strong>Sweden Central</strong> region. Match traffic and relay logs are therefore processed inside the European Economic Area.</p>
 <p>Microsoft acts as a processor for this hosting and is bound by its data processing terms. In limited support scenarios Microsoft personnel outside the EEA may access infrastructure data; where that happens, Microsoft's Standard Contractual Clauses and EU Data Boundary commitments apply. See <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft's privacy statement</a>.</p>
 
-<h2>How long it is kept</h2>
+<h3 id="retention">How long it is kept</h3>
 <ul>
 <li><strong>Match data</strong>, including your player name and game state, is held only in the relay's memory for the duration of the match. It is not written to any database or file. When the match ends or the room is cleaned up, it is gone.</li>
 <li><strong>Relay operational logs</strong> are stored in Azure Log Analytics with a retention period of <strong>30 days</strong>, after which they are deleted automatically.</li>
 <li><strong>Diagnostic logs on your own device</strong> stay there until you clear the Application's data or uninstall it. The Service Provider cannot access them.</li>
 </ul>
 
-<h2>Third parties</h2>
+<h3 id="third-parties">Third parties</h3>
 <p>The Application is distributed through Google Play. Google collects its own telemetry about installs, crashes and store activity, governed by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 <p>The Application uses the Google Play In-App Updates service to check whether a newer version is available, and may use the Google Play Integrity service to confirm that the copy of the game connecting to multiplayer is a genuine, unmodified one. Both are provided by Google and communicate with Google Play, not with the Service Provider.</p>
 <p>The Service Provider may disclose information where it is legally required to do so, such as to comply with a court order or similar legal process, or where it believes in good faith that disclosure is necessary to protect its rights, protect the safety of a person, investigate fraud, or respond to a lawful government request.</p>
 <p>No other third parties receive your data.</p>
 
-<h2>Advertising</h2>
+<h3 id="advertising">Advertising</h3>
 <p>The Application does not currently display advertisements and contains no advertising SDK.</p>
 <p>The Service Provider may introduce advertising in a future version. If that happens, this Privacy Policy will be updated before that version is released, the updated policy will be presented to you inside the Application for acceptance, and where the law requires your consent for advertising identifiers or personalised advertising, that consent will be requested separately and you will be able to decline it.</p>
 
-<h2>Your rights</h2>
+<h3 id="rights">Your rights</h3>
 <p>If you are in the EEA or the UK, you have the right to request access to your personal data, to have it corrected or erased, to restrict or object to its processing, and to receive it in a portable form. Where processing rests on legitimate interests, you may object at any time.</p>
 <p>In practice, because the Application keeps no accounts and retains nothing about you beyond the short-lived logs described above, there is usually very little to retrieve once a match has ended. You can also stop all processing at any time by playing only the offline modes, or by uninstalling the Application.</p>
 <p>To exercise any of these rights, email <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>. The Service Provider will respond within one month.</p>
 <p>If you believe your data has been handled improperly, you have the right to complain to a supervisory authority. In Sweden this is the Swedish Authority for Privacy Protection, Integritetsskyddsmyndigheten (IMY), <a href="https://www.imy.se">www.imy.se</a>. You may also complain to the authority in your own country of residence.</p>
 
-<h2>Age requirement</h2>
+<h3 id="age">Age requirement</h3>
 <p>The Application is intended for players aged 13 and over. It is not directed at children under 13, and the Service Provider does not knowingly collect personal data from them.</p>
 <p>Some countries in the EEA set the age of digital consent higher than 13, up to 16. If you are under that age in your country, please use the online multiplayer mode only with the permission of a parent or guardian.</p>
 <p>If you are a parent or guardian and believe a child under 13 has provided personal information through the Application, please contact <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a> and it will be deleted promptly.</p>
 
-<h2>No user accounts</h2>
+<h3 id="no-accounts">No user accounts</h3>
 <p>The Application does not offer account registration and stores no profile about you. There is therefore no account to delete. If you would still like the Service Provider to remove anything it may hold, email <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>.</p>
 
-<h2>Security</h2>
+<h3 id="security">Security</h3>
 <p>Traffic between your device and the relay is encrypted in transit using HTTPS. The relay stores no database of players and holds no passwords or payment details, so there is no store of credentials to be lost. Access to the hosting environment and its logs is restricted to the Service Provider.</p>
 <p>No method of transmission or storage is completely secure, and the Service Provider cannot guarantee absolute security.</p>
 
-<h2>Changes to this policy</h2>
+<h3 id="privacy-changes">Changes to this policy</h3>
 <p>This Privacy Policy may be updated from time to time. When a change materially affects how your information is handled, the updated policy will be shown inside the Application and you will be asked to accept it before continuing to play. The current version is always published at this address.</p>
 <p>This Privacy Policy is effective as of 16 August 2026.</p>
 
-<h2>Contact</h2>
+<h3 id="privacy-contact">Contact</h3>
 <p>For any question about this policy or about privacy in the Application, email the Service Provider at <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>.</p>
 
+<a class="totop" href="#top">&uarr; Back to contents</a>
+
+
+<h2 class="doc" id="terms">Terms and Conditions</h2>
+<p class="effective">Effective 16 August 2026</p>
+
+<p>These Terms and Conditions govern your use of the Space Trade Company app (the &ldquo;Application&rdquo;), created by Einar Sandstrom (the &ldquo;Service Provider&rdquo;). The Application is provided free of charge.</p>
+<p>By downloading or using the Application you agree to these Terms. Please read them before you play. If you do not agree to them, do not use the Application.</p>
+
+<h3 id="terms-age">Age requirement</h3>
+<p>You must be at least 13 years old to use the Application. If you are under the age of digital consent in your country, which is 13 in Sweden and up to 16 in some other EEA countries, you may use the online multiplayer mode only with the permission of a parent or guardian.</p>
+
+<h3 id="licence">Your licence to use the Application</h3>
+<p>The Service Provider grants you a personal, non-exclusive, non-transferable, revocable licence to install and use the Application on devices you own or control, for your own private, non-commercial enjoyment.</p>
+<p>All trademarks, copyrights, database rights and other intellectual property rights in the Application, including its artwork, card designs, text and code, remain the property of the Service Provider. You may not copy, redistribute, sell, rent or sublicense the Application, create derivative versions of it, or remove or alter any notices it contains.</p>
+<p>You may not attempt to extract the source code of the Application, decompile it, disassemble it, or reverse engineer it, except to the extent that such a restriction is prohibited by applicable law. In particular, nothing in these Terms limits any right you have under Article 6 of Directive 2009/24/EC to decompile the Application for the purpose of achieving interoperability.</p>
+
+<h3 id="fair-play">Fair play in online multiplayer</h3>
+<p>The Application has no chat, messaging, voice or image sharing. The only content you supply that other players can see is the short player name you choose when you create or join a game. That name is visible to everyone in your match, so when you use online multiplayer you agree that you will not:</p>
+<ul>
+<li>choose a player name that is obscene, hateful, harassing, sexually explicit, or that impersonates another person or the Service Provider;</li>
+<li>cheat, exploit bugs, use modified clients, or otherwise interfere with the fairness of a match for other players;</li>
+<li>attempt to disrupt, overload, probe or gain unauthorised access to the relay server or to other players' devices;</li>
+<li>use the Application for any unlawful purpose.</li>
+</ul>
+<p>If you encounter a player name that breaks these rules, please report it to <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a> with the room code and approximate time, and it will be reviewed.</p>
+<p>The Service Provider may remove a player from a match, block access to the online multiplayer service, or close a room, where there are reasonable grounds to believe these rules have been broken or that doing so is necessary to protect other players or the service. Where it is practical and lawful to do so, you will be told why.</p>
+
+<h3 id="cost">Cost, advertising and future changes</h3>
+<p>The Application is currently free and contains no advertisements and no in-app purchases.</p>
+<p>The Service Provider may change this in a future version, for example by introducing advertising or paid content. Any such change will be communicated clearly before it takes effect and will never apply retroactively to something you have already obtained. Where advertising requires your consent under applicable law, that consent will be requested separately and you may decline it.</p>
+
+<h3 id="availability">Service availability</h3>
+<p>The online multiplayer feature depends on a relay server that the Service Provider hosts and pays for. The Service Provider gives no guarantee that this service will remain available indefinitely and may discontinue, suspend or modify it at any time, including for cost reasons. The single-player, solo and tutorial modes do not use the relay and will continue to work regardless.</p>
+<p>The Service Provider may issue updates to the Application, and the operating-system requirements may change over time. You may need to install updates to continue using online multiplayer, since the relay may decline connections from outdated versions in order to keep all players in a match on the same rules. The Service Provider does not guarantee that it will always keep the Application compatible with your particular device or operating-system version.</p>
+
+<h3 id="device">Your device and your connection</h3>
+<p>You are responsible for the device you play on and for keeping it secure. Some features of the Application need an active internet connection over Wi-Fi or mobile data. The Service Provider is not responsible if the Application does not work fully because you have no connection, have used up your data allowance, or your device has run out of battery.</p>
+<p>If you play outside a Wi-Fi area, your mobile network provider's terms still apply and you may incur data charges, including roaming charges when you are outside your home territory. You accept responsibility for those charges. If you are not the bill payer for the device, the Service Provider assumes you have the bill payer's permission.</p>
+<p>The Service Provider strongly advises against rooting or jailbreaking your device. Doing so can expose it to malware, compromise its security features, and may stop the Application from working correctly or at all.</p>
+
+<h3 id="disclaimer">Disclaimer</h3>
+<p>The Application is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo;, without warranties of any kind beyond those that cannot be excluded by law. The Service Provider does not warrant that the Application will be uninterrupted, error-free, or free of defects, or that it will meet your particular expectations.</p>
+
+<h3 id="liability">Limitation of liability</h3>
+<p>To the maximum extent permitted by Swedish and European Union law, the Service Provider is not liable for any indirect or consequential loss, loss of data, or loss of enjoyment arising from your use of, or inability to use, the Application.</p>
+<p>Nothing in these Terms excludes or limits the Service Provider's liability for death or personal injury caused by negligence, for fraud or fraudulent misrepresentation, or for any other liability that cannot lawfully be excluded or limited.</p>
+<p>Nothing in these Terms affects your mandatory rights as a consumer under the law of your country of residence.</p>
+
+<h3 id="termination">Termination</h3>
+<p>You may stop using the Application at any time by uninstalling it. The Service Provider may terminate your licence to use the Application if you materially breach these Terms, and may cease providing the Application generally. On termination, the rights granted to you under these Terms end and you must stop using the Application and, where appropriate, delete it from your device.</p>
+
+<h3 id="terms-third-party">Third-party services</h3>
+<p>The Application is distributed through Google Play and uses Google Play services for update checks and app-integrity verification. Those services have their own terms:</p>
+<ul>
+<li><a href="https://policies.google.com/terms">Google Play Terms of Service</a></li>
+<li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+</ul>
+<p>The relay server is hosted on Microsoft Azure. See <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft's privacy statement</a>.</p>
+
+<h3 id="governing-law">Governing law and disputes</h3>
+<p>These Terms are governed by the laws of Sweden, excluding its conflict-of-law rules, and disputes arising from them fall under the jurisdiction of the Swedish courts.</p>
+<p>If you are a consumer resident in the European Union, this does not deprive you of the protection of any mandatory provisions of the law of your own country, and you may also bring proceedings before the courts of your country of residence.</p>
+
+<h3 id="terms-changes">Changes to these Terms</h3>
+<p>The Service Provider may update these Terms from time to time. When a change is material, the updated Terms will be shown inside the Application and you will be asked to accept them before continuing to play. The current version is always published at this address, alongside the Privacy Policy.</p>
+<p>These Terms and Conditions are effective as of 16 August 2026.</p>
+
+<h3 id="terms-contact">Contact</h3>
+<p>If you have any question or suggestion about these Terms, email the Service Provider at <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>.</p>
+
+<a class="totop" href="#top">&uarr; Back to contents</a>
+
 <footer>
-This page mirrors the Privacy Policy shown inside the app.<br>
-Space Trade Company &middot; <a href="terms.html">Terms and Conditions</a> &middot; <a href="index.html">Home</a>
+This page mirrors the Privacy Policy and Terms and Conditions shown inside the app.<br>
+Space Trade Company &middot; Contact <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>
 </footer>
 
 </main>
