@@ -4,90 +4,182 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Space Trade Company</title>
+<meta name="description" content="Privacy Policy for the Space Trade Company mobile game.">
 <style>
-  body { font-family: Georgia, 'Times New Roman', serif; max-width: 720px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #222; background: #fdfdfb; }
-  h1 { font-size: 1.9rem; border-bottom: 2px solid #444; padding-bottom: .4rem; }
-  h2 { font-size: 1.25rem; margin-top: 2rem; color: #333; }
-  a { color: #0a58a3; }
-  ul { padding-left: 1.4rem; }
-  footer { margin-top: 3rem; font-size: .85rem; color: #777; border-top: 1px solid #ddd; padding-top: .8rem; }
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f7f9;
+    --text: #1c1f24;
+    --muted: #5b6470;
+    --accent: #8a6a1f;
+    --border: #e2e5ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171c;
+      --surface: #1c2027;
+      --text: #e6e9ee;
+      --muted: #9aa4b2;
+      --accent: #d9b45c;
+      --border: #2a2f38;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 {
+    font-size: clamp(1.7rem, 5vw, 2.3rem);
+    line-height: 1.2;
+    margin: 0 0 .35rem;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.18rem;
+    margin: 2.4rem 0 .6rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--border);
+    color: var(--accent);
+  }
+  p, li { color: var(--text); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--accent); overflow-wrap: break-word; }
+  .effective { color: var(--muted); font-size: .92rem; margin: 0 0 2rem; }
+  .glance {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+  }
+  .glance ul { margin: 0; }
+  .address {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: .9rem 1.1rem;
+    margin: 1rem 0;
+    line-height: 1.5;
+  }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: .9rem;
+  }
+  footer a { color: var(--muted); }
 </style>
 </head>
 <body>
+<main>
 
 <h1>Privacy Policy</h1>
+<p class="effective">Space Trade Company &middot; Effective 16 August 2026</p>
 
-<p>This privacy policy applies to the Space Trade Company app (hereby referred to as "Application") for mobile devices that was created by Einar Sandstrom (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".</p>
+<p>This Privacy Policy explains what happens to your information when you use the Space Trade Company app (the &ldquo;Application&rdquo;), a game created by Einar Sandstrom (the &ldquo;Service Provider&rdquo;). The Application is free to use and is provided &ldquo;AS IS&rdquo;.</p>
 
-<h2>Information Collection and Use</h2>
-
-<p>The Application is a card game with both single-player and online multiplayer modes. When you use the online multiplayer mode, your device connects to a relay server operated by the Service Provider, which is hosted on Microsoft Azure. The following information is processed during multiplayer sessions:</p>
-
+<div class="glance">
+<strong>At a glance</strong>
 <ul>
-  <li>Your device's Internet Protocol (IP) address, which is visible to the relay server while you are connected, as it is required for any internet connection.</li>
-  <li>A player name that you choose when joining a multiplayer game.</li>
-  <li>Your in-game moves and game state, which are forwarded to the other players in your session.</li>
+<li>The Application has no user accounts, no sign-in, and no passwords.</li>
+<li>Single-player and tutorial modes send nothing anywhere. They work fully offline.</li>
+<li>Online multiplayer sends only your chosen player name and your in-game moves, and only to the other players in your match.</li>
+<li>No advertising, no analytics SDKs, no tracking, no marketing email, no selling of data.</li>
+<li>No location data, no contacts, no photos, no files, no advertising identifier, no device identifier.</li>
+<li>Match data is held in memory on the relay for the length of the match and is discarded when the match ends.</li>
+</ul>
+</div>
+
+<h2>Who is responsible for your data</h2>
+<p>The data controller for the processing described here is:</p>
+<div class="address">
+Einar Sandstrom<br>
+M&aring;nskensv&auml;gen 54<br>
+146&nbsp;46 Tullinge<br>
+Sweden<br>
+Email: <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>
+</div>
+<p>The Service Provider is an individual developer based in Sweden. There is no statutory requirement for a Data Protection Officer for processing of this scale, and none has been appointed. Please direct all privacy questions to the email address above.</p>
+
+<h2>What information is processed</h2>
+<p>In single-player, solo and tutorial modes, the Application processes no personal data at all and does not require an internet connection.</p>
+<p>When you use online multiplayer, your device connects to a relay server operated by the Service Provider. The following is processed during a multiplayer session:</p>
+<ul>
+<li>The player name you choose when creating or joining a game. This name is shown to the other players in your match. You are free to use a nickname; you do not have to use your real name.</li>
+<li>Your in-game moves and game state, which are forwarded to the other players in your match so everyone sees the same board.</li>
+<li>Your device's Internet Protocol (IP) address, which is necessarily visible to the relay while your device is connected, as it is to any server you connect to on the internet. The Application's own code does not record or store your IP address.</li>
+</ul>
+<p>The relay writes operational log messages so the Service Provider can keep the service running and diagnose faults. These logs may include room codes, player names, timing information and connection events. The Application does not gather your location, does not read your contacts, files or photos, does not access the camera or microphone, and does not collect any advertising or device identifier. The only Android permission the Application requests is <code>INTERNET</code>.</p>
+<p>The Application also writes diagnostic log messages to your device's own storage. These stay on your device, are never transmitted to the Service Provider, and are deleted when you clear the Application's data or uninstall it.</p>
+<p>The Application does not use Artificial Intelligence technologies to process your data. The computer opponents in the game are rule-based and do not analyse anything you type.</p>
+
+<h2>Purposes and legal basis</h2>
+<p>Under the General Data Protection Regulation (GDPR), the Service Provider relies on the following legal bases:</p>
+<ul>
+<li><strong>Delivering the multiplayer match you asked to join</strong>, which requires your player name, your game state and a live connection: performance of a contract, GDPR Article 6(1)(b). Without this information a multiplayer match cannot function.</li>
+<li><strong>Keeping the relay running, diagnosing faults, and preventing abuse or misuse of the service</strong>: legitimate interests, GDPR Article 6(1)(f). The Service Provider has weighed this against your interests and processes only the minimum needed, for a short time, with no profiling.</li>
+</ul>
+<p>Your data is never used for advertising, profiling, automated decision-making, or any form of tracking, and is never sold or rented to anyone.</p>
+
+<h2>Where your data is processed</h2>
+<p>The relay server runs on Microsoft Azure in the <strong>Sweden Central</strong> region. Match traffic and relay logs are therefore processed inside the European Economic Area.</p>
+<p>Microsoft acts as a processor for this hosting and is bound by its data processing terms. In limited support scenarios Microsoft personnel outside the EEA may access infrastructure data; where that happens, Microsoft's Standard Contractual Clauses and EU Data Boundary commitments apply. See <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft's privacy statement</a>.</p>
+
+<h2>How long it is kept</h2>
+<ul>
+<li><strong>Match data</strong>, including your player name and game state, is held only in the relay's memory for the duration of the match. It is not written to any database or file. When the match ends or the room is cleaned up, it is gone.</li>
+<li><strong>Relay operational logs</strong> are stored in Azure Log Analytics with a retention period of <strong>30 days</strong>, after which they are deleted automatically.</li>
+<li><strong>Diagnostic logs on your own device</strong> stay there until you clear the Application's data or uninstall it. The Service Provider cannot access them.</li>
 </ul>
 
-<p>The relay server writes log messages for operational and debugging purposes. These logs are stored within the Service Provider's Microsoft Azure account and may include IP addresses, player names, and event metadata associated with multiplayer sessions. The logs are used solely for keeping the service running and for diagnosing problems.</p>
+<h2>Third parties</h2>
+<p>The Application is distributed through Google Play. Google collects its own telemetry about installs, crashes and store activity, governed by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+<p>The Application uses the Google Play In-App Updates service to check whether a newer version is available, and may use the Google Play Integrity service to confirm that the copy of the game connecting to multiplayer is a genuine, unmodified one. Both are provided by Google and communicate with Google Play, not with the Service Provider.</p>
+<p>The Service Provider may disclose information where it is legally required to do so, such as to comply with a court order or similar legal process, or where it believes in good faith that disclosure is necessary to protect its rights, protect the safety of a person, investigate fraud, or respond to a lawful government request.</p>
+<p>No other third parties receive your data.</p>
 
-<p>The Application also writes diagnostic log messages to your device's local storage. These logs remain on your device, are not transmitted to the Service Provider, and can be removed by clearing the application's data or uninstalling the Application.</p>
+<h2>Advertising</h2>
+<p>The Application does not currently display advertisements and contains no advertising SDK.</p>
+<p>The Service Provider may introduce advertising in a future version. If that happens, this Privacy Policy will be updated before that version is released, the updated policy will be presented to you inside the Application for acceptance, and where the law requires your consent for advertising identifiers or personalised advertising, that consent will be requested separately and you will be able to decline it.</p>
 
-<p>The Application does not collect any data when used in single-player mode. The Application does not gather precise information about the location of your mobile device. The Application does not display advertisements, does not contain analytics SDKs, and does not send marketing communications.</p>
+<h2>Your rights</h2>
+<p>If you are in the EEA or the UK, you have the right to request access to your personal data, to have it corrected or erased, to restrict or object to its processing, and to receive it in a portable form. Where processing rests on legitimate interests, you may object at any time.</p>
+<p>In practice, because the Application keeps no accounts and retains nothing about you beyond the short-lived logs described above, there is usually very little to retrieve once a match has ended. You can also stop all processing at any time by playing only the offline modes, or by uninstalling the Application.</p>
+<p>To exercise any of these rights, email <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>. The Service Provider will respond within one month.</p>
+<p>If you believe your data has been handled improperly, you have the right to complain to a supervisory authority. In Sweden this is the Swedish Authority for Privacy Protection, Integritetsskyddsmyndigheten (IMY), <a href="https://www.imy.se">www.imy.se</a>. You may also complain to the authority in your own country of residence.</p>
 
-<p>The Application does not use Artificial Intelligence (AI) technologies to process your data or provide features. The game's computer opponents are rule-based and do not analyze user input.</p>
+<h2>Age requirement</h2>
+<p>The Application is intended for players aged 13 and over. It is not directed at children under 13, and the Service Provider does not knowingly collect personal data from them.</p>
+<p>Some countries in the EEA set the age of digital consent higher than 13, up to 16. If you are under that age in your country, please use the online multiplayer mode only with the permission of a parent or guardian.</p>
+<p>If you are a parent or guardian and believe a child under 13 has provided personal information through the Application, please contact <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a> and it will be deleted promptly.</p>
 
-<h2>Third Party Access</h2>
-
-<p>The Application is distributed through Google Play. Standard Play Store telemetry is collected by Google and governed by their privacy policy.</p>
-
-<ul>
-  <li><a href="https://policies.google.com/privacy">Google Play Services</a></li>
-</ul>
-
-<p>The multiplayer relay is hosted on Microsoft Azure. Azure's infrastructure may log connection metadata such as IP addresses for operational and security purposes. See <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft's privacy statement</a>.</p>
-
-<p>The Service Provider may disclose information:</p>
-<ul>
-  <li>as required by law, such as to comply with a subpoena or similar legal process;</li>
-  <li>when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request.</li>
-</ul>
-
-<h2>Opt-Out Rights</h2>
-
-<p>You can stop all collection of information by the Application easily by uninstalling it, or by playing only the single-player mode. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.</p>
-
-<h2>Data Retention Policy</h2>
-
-<p>The Service Provider does not use player names, game-session data, or IP addresses for any purpose beyond delivering the multiplayer match and operating the relay. Relay server logs stored in Microsoft Azure are retained for operational and security purposes for the period configured in the Service Provider's Azure account, after which they are automatically deleted.</p>
-
-<p>Device-local diagnostic logs are retained on your device until you clear the application's data or uninstall the Application. The Service Provider has no access to these logs.</p>
-
-<p>If you would like the Service Provider to delete any information you believe has been retained, please contact <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a> and they will respond in a reasonable time.</p>
-
-<h2>Children</h2>
-
-<p>The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13. The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. If the Service Provider discovers that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (<a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>) so that they will be able to take the necessary actions.</p>
+<h2>No user accounts</h2>
+<p>The Application does not offer account registration and stores no profile about you. There is therefore no account to delete. If you would still like the Service Provider to remove anything it may hold, email <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>.</p>
 
 <h2>Security</h2>
+<p>Traffic between your device and the relay is encrypted in transit using HTTPS. The relay stores no database of players and holds no passwords or payment details, so there is no store of credentials to be lost. Access to the hosting environment and its logs is restricted to the Service Provider.</p>
+<p>No method of transmission or storage is completely secure, and the Service Provider cannot guarantee absolute security.</p>
 
-<p>The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides electronic and procedural safeguards to protect information the Service Provider processes and maintains. Multiplayer traffic between your device and the relay is transmitted over HTTPS.</p>
+<h2>Changes to this policy</h2>
+<p>This Privacy Policy may be updated from time to time. When a change materially affects how your information is handled, the updated policy will be shown inside the Application and you will be asked to accept it before continuing to play. The current version is always published at this address.</p>
+<p>This Privacy Policy is effective as of 16 August 2026.</p>
 
-<h2>Changes</h2>
+<h2>Contact</h2>
+<p>For any question about this policy or about privacy in the Application, email the Service Provider at <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>.</p>
 
-<p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p>
+<footer>
+This page mirrors the Privacy Policy shown inside the app.<br>
+Space Trade Company &middot; <a href="terms.html">Terms and Conditions</a> &middot; <a href="index.html">Home</a>
+</footer>
 
-<p>This privacy policy is effective as of 2026-05-22.</p>
-
-<h2>Your Consent</h2>
-
-<p>By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.</p>
-
-<h2>Contact Us</h2>
-
-<p>If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at <a href="mailto:stc.dev@outlook.com">stc.dev@outlook.com</a>.</p>
-
-<footer>Space Trade Company — privacy policy. This page mirrors the policy shown inside the app.</footer>
-
+</main>
 </body>
 </html>
